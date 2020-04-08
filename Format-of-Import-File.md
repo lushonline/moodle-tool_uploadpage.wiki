@@ -1,4 +1,4 @@
-The import file used is CSV format, and UTF-8 encoded.
+The import file used is text delimited format, and UTF-8 encoded.
 
 |COLUMN ORDER|COLUMN HEADER|DESCRIPTION|REQUIRED|EXAMPLE|
 |---------------|-------------|---------|----------|----------|
